@@ -32,7 +32,7 @@ fun main() {
         println() // พิมพ์บรรทัดว่างเพื่อความสวยงาม
     }
 }
-
+fun celsiusToFahrenheit(celsius: Double): Double = ctof(celsius)
 // 4. สร้างฟังก์ชันแยกสำหรับการแปลงหน่วย Celsius to Fahrenheit: celsiusToFahrenheit
 // สูตร celsius * 9.0 / 5.0 + 32
 // 🚨
@@ -96,3 +96,4 @@ fun convertKilometersToMiles() {
 
     println("Result: $km km is ${"%.2f".format(milesResult)} miles")
 }
+

@@ -1,3 +1,4 @@
+import org.example.ctof
 import kotlin.test.Test
 import kotlin.test.assertEquals
 
@@ -14,7 +15,7 @@ class WorkshopTest {
         val expectedFahrenheit = 68.0
 
         // Act: เรียกใช้ฟังก์ชันที่ต้องการทดสอบ
-        val actualFahrenheit = celsiusToFahrenheit(celsiusInput)
+        val actualFahrenheit = ctof(celsiusInput)
 
         // Assert: ตรวจสอบว่าผลลัพธ์ที่ได้ตรงกับที่คาดหวัง
         assertEquals(expectedFahrenheit, actualFahrenheit, 0.001, "20°C should be 68°F")
